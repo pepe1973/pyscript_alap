@@ -1,0 +1,2 @@
+./images/kocsi.jpg
+./images/kocsi2.jpg

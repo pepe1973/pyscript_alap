@@ -1,0 +1,6 @@
+{
+    "files": {
+        "http://localhost:5500/beolvas.py": "beolvas.py",
+        "http://localhost:5500/tartalom.txt": "tartalom.txt"
+    }
+}
